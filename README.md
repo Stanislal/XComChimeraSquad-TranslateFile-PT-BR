@@ -1,0 +1,1 @@
+# XComChimeraSquad-TranslateFile-PT-BR
